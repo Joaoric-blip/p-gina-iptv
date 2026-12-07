@@ -6,7 +6,8 @@ import {
   Clapperboard,
   Film,
   Headphones,
-  Laptop,
+  CirclePlay,
+  Goal,
   Menu,
   MonitorPlay,
   Play,
@@ -99,7 +100,7 @@ function App() {
             <div className="orbit orbit-one" /><div className="orbit orbit-two" />
             <div className="screen-card">
               <div className="screen-top"><span className="screen-live"><i /> AO VIVO</span><span>21:45</span></div>
-              <div className="screen-image"><div className="screen-glow" /><div className="screen-play"><Play size={25} fill="currentColor" /></div><span className="screen-caption">A melhor experiência começa aqui.</span></div>
+              <div className="screen-image"><img src="./hero-room.png" alt="Casal assistindo TV em uma sala aconchegante" /><div className="screen-glow" /><div className="screen-play"><Play size={25} fill="currentColor" /></div><span className="screen-caption">A melhor experiência começa aqui.</span></div>
               <div className="screen-bottom"><span><span className="equalizer"><i /><i /><i /><i /></span> Streamline original</span><span>4K UHD</span></div>
             </div>
             <div className="floating-chip chip-channels"><Tv size={17} /><span><strong>+10.000</strong><small>canais ao vivo</small></span></div>
@@ -108,6 +109,10 @@ function App() {
         </section>
 
         <section className="stats-bar"><div><strong>99.9%</strong><span>Uptime garantido</span></div><i /><div><strong>24/7</strong><span>Suporte de verdade</span></div><i /><div><strong>+10.000</strong><span>Canais disponíveis</span></div></section>
+
+        <section className="trial-banner section-wrap" id="teste-gratis">
+          <div className="trial-copy"><span className="section-kicker">Acesso especial</span><h2><span>4 horas</span><br />grátis para você.</h2><p>Teste agora sem compromisso. Filmes, séries, TV ao vivo e futebol — tudo na palma da sua mão.</p><div className="trial-types"><span><Film size={17} /> Filmes</span><span><CirclePlay size={17} /> Séries</span><span><Tv size={17} /> TV ao vivo</span><span><Goal size={17} /> Futebol</span></div><button className="button button-primary" onClick={() => window.open('https://wa.me/5500000000000', '_blank')}>Quero meu teste de 4 horas <ArrowRight size={18} /></button></div>
+        </section>
 
         <section className="intro section-wrap" id="o-que-e">
           <div className="section-heading split-heading"><div><span className="section-kicker">01 — simplicidade primeiro</span><h2>Televisão.<br /><span>Do seu jeito.</span></h2></div><p>IPTV é TV pela internet. Sem antena, sem cabo, sem complicação. Você escolhe o que assistir e leva sua programação para onde quiser.</p></div>
